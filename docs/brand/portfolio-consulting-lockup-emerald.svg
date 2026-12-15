@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200">
+  <defs></defs>
+  <g fill="none" stroke="#12A766" stroke-linecap="round" transform="translate(8,40)">
+    <line x1="37" y1="17" x2="37" y2="105" stroke-width="7"></line>
+    <circle cx="64" cy="42" r="25" stroke-width="7"></circle>
+    <ellipse cx="64" cy="42" rx="9.5" ry="25" stroke-width="2.4"></ellipse>
+    <line x1="44" y1="42" x2="84" y2="42" stroke-width="2.4"></line>
+  </g>
+  <line x1="150" y1="68" x2="150" y2="132" stroke="#12A766" stroke-width="1.4" opacity=".25"></line>
+  <text class="pf" x="184" y="108">Portfolio</text>
+  <text class="cs" x="186" y="140">CONSULTING</text>
+</svg>

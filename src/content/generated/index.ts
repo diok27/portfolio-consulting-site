@@ -1,0 +1,26 @@
+import type { Article } from "@/lib/articles";
+import { G01 } from "./g01";
+import { G02 } from "./g02";
+import { G03 } from "./g03";
+import { G04 } from "./g04";
+import { G05 } from "./g05";
+import { G06 } from "./g06";
+import { G07 } from "./g07";
+import { G08 } from "./g08";
+import { G09 } from "./g09";
+import { G10 } from "./g10";
+import { G11 } from "./g11";
+import { G12 } from "./g12";
+import { G13 } from "./g13";
+import { G14 } from "./g14";
+import { G15 } from "./g15";
+import { G16 } from "./g16";
+import { G17 } from "./g17";
+import { G18 } from "./g18";
+import { G19 } from "./g19";
+import { G20 } from "./g20";
+import { G21 } from "./g21";
+import { G22 } from "./g22";
+import { G23 } from "./g23";
+
+export const GENERATED: Article[] = [...G01, ...G02, ...G03, ...G04, ...G05, ...G06, ...G07, ...G08, ...G09, ...G10, ...G11, ...G12, ...G13, ...G14, ...G15, ...G16, ...G17, ...G18, ...G19, ...G20, ...G21, ...G22, ...G23];
